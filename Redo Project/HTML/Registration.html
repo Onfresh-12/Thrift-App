@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Alajo Thrift • Contributor Registration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- W3Schools CSS -->
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background-color: #f4f6f8;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background-color: #1976D2;
+      color: white;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding-top: 20px;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 12px 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background-color: #1565C0;
+    }
+
+    /* Main content */
+    .main-content {
+      margin-left: 220px;
+      padding: 30px;
+    }
+
+    .page-title {
+      margin-bottom: 20px;
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #333;
+    }
+
+    /* Card */
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    label {
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+    }
+
+    .muted {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    button {
+      width: 100%;
+      background-color: #1976D2;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #1565C0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2 class="w3-center">Alajo</h2>
+    <a href="index.html"><i class="fa fa-home"></i> Home</a>
+    <a href="registration.html" class="active"><i class="fa fa-user-plus"></i> Registration</a>
+    <a href="Contributors.html"><i class="fa fa-credit-card"></i> Contribution</a>
+    <a href="Dashboard.html"><i class="fa fa-bar-chart"></i> Dashboard</a>
+    <a href="Reports.html"><i class="fa fa-file-text"></i> Reports</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="page-title"><i class="fa fa-user-plus"></i> Contributor Registration</div>
+
+    <div class="card">
+      <p class="muted">Register Shop Owners and Street Traders. Fields marked * are required.</p>
+
+      <form onsubmit="return RegisterContributor()">
+        <div class="w3-row-padding">
+          <div class="w3-third">
+            <label for="SURNAME">Surname</label>
+            <input id="SURNAME" class="w3-input w3-border" type="text" required>
+          </div>
+          <div class="w3-third">
+            <label for="FIRSTNAME">First Name</label>
+            <input id="FIRSTNAME" class="w3-input w3-border" type="text">
+          </div>
+          <div class="w3-third">
+            <label for="OTHERNAMES">Other Names</label>
+            <input id="OTHERNAMES" class="w3-input w3-border" type="text">
+            <p class="muted">Optional</p>
+          </div>
+        </div>
+
+        <div class="w3-row-padding">
+          <div class="w3-third">
+            <label for="TRADER">Category</label>
+            <select id="TRADER" class="w3-select w3-border">
+              <option value="" disabled selected>Select Trader Type</option>
+              <option value="Shop Owner">Shop Owner</option>
+              <option value="Street Trader">Street Trader</option>
+            </select>
+          </div>
+          <div class="w3-third">
+            <label for="CONTRIBUTENUM">Contribution Number *</label>
+            <input id="CONTRIBUTENUM" class="w3-input w3-border" type="text"
+              placeholder="Generated Automatically" readonly>
+          </div>
+          <div class="w3-third">
+            <label for="SHOPNUM">Shop Number</label>
+            <input id="SHOPNUM" class="w3-input w3-border" type="text" placeholder="e.g., Block B-12">
+            <p id="error-message"></p>
+          </div>
+        </div>
+
+        <div class="w3-row-padding">
+          <div class="w3-third">
+            <label for="GENDER">Gender</label>
+            <select id="GENDER" class="w3-select w3-border"></select>
+          </div>
+          <div class="w3-third">
+            <label for="D.O.B">Date of Birth</label>
+            <input id="D.O.B" class="w3-input w3-border" type="date">
+          </div>
+          <div class="w3-third">
+            <label for="NUMBER">Mobile Number</label>
+            <input id="NUMBER" class="w3-input w3-border" type="tel" placeholder="0803 123 4567">
+          </div>
+        </div>
+
+        <div class="w3-row-padding">
+          <div class="w3-half">
+            <label for="ADDRESS">Residential Address</label>
+            <input id="ADDRESS" class="w3-input w3-border" type="text">
+          </div>
+          <div class="w3-half">
+            <label for="ORIGIN">State of Origin</label>
+            <select id="ORIGIN" class="w3-select w3-border"></select>
+          </div>
+        </div>
+
+        <button id="SUBMITBtn" type="submit"><i class="fa fa-save"></i> REGISTER</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="../JS/Registration.js"></script>
+</body>
+
+</html>
